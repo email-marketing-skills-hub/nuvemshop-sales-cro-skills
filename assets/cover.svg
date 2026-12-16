@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700" role="img" aria-labelledby="title desc">
+<title id="title">Nuvemshop Sales &amp; CRO Skills</title><desc id="desc">Automations.app cover with ten agent skills and a cloud and conversion chart.</desc>
+<defs><linearGradient id="back" x2="1" y2="1"><stop stop-color="#071e25"/><stop offset="1" stop-color="#0d554a"/></linearGradient><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#0c383b"/><stop offset="1" stop-color="#147463"/></linearGradient><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#b7f9e5" opacity=".22"/></pattern><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".34" stop-color="white"/></linearGradient><mask id="dotfade"><rect x="720" width="680" height="700" fill="url(#fade)"/></mask></defs>
+<rect width="1400" height="700" fill="url(#back)"/>
+<rect x="720" width="680" height="700" fill="url(#dots)" mask="url(#dotfade)"/>
+<rect x="42" y="42" width="1316" height="616" rx="34" fill="none" stroke="#a0f3dc" stroke-opacity=".20" stroke-width="2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="100" y="114" width="277" height="46" rx="23" fill="#1c4749" stroke="#40716d"/>
+<circle cx="123" cy="137" r="5" fill="#acffdc"/>
+<text x="142" y="143" font-size="17" font-weight="700" letter-spacing="2" fill="#d5fff0">AUTOMATIONS.APP</text>
+<text x="96" y="283" font-size="78" font-weight="700" fill="#effff9">Nuvemshop</text>
+<text x="96" y="380" font-size="96" font-weight="700" fill="#b6f9da">Sales &amp; CRO</text>
+<text x="101" y="462" font-size="29" fill="#cce8df">Find where Brazilian shoppers drop off.</text>
+<text x="101" y="503" font-size="29" fill="#cce8df">Improve checkout, shipping and signups.</text>
+<rect x="99" y="555" width="235" height="47" rx="23.5" fill="#d6f8a9"/>
+<text x="216.5" y="585" text-anchor="middle" font-size="17" font-weight="700" letter-spacing="1.65" fill="#153733">10 AGENT SKILLS</text>
+</g>
+<g transform="translate(921 169)">
+<rect x="-15" y="-13" width="363" height="363" rx="95" fill="none" stroke="#a4f1d4" stroke-opacity=".27" stroke-width="2" transform="rotate(12 166 166)"/>
+<rect x="0" y="15" width="340" height="340" rx="85" fill="#06252a" opacity=".8"/>
+<rect width="340" height="340" rx="85" fill="url(#tile)" stroke="#95ddc7" stroke-opacity=".55" stroke-width="2"/>
+<rect x="15" y="15" width="310" height="310" rx="72" fill="none" stroke="#9ae8d1" stroke-opacity=".23" stroke-width="2"/>
+<g transform="translate(15 18)"><g stroke-linecap="round" stroke-linejoin="round"><path d="M69 207c-20 0-32-13-32-30 0-16 12-29 30-30 3-26 25-45 52-45 20 0 35 9 45 26 7-6 16-10 26-10 21 0 38 15 40 34 22 1 40 16 40 36 0 23-17 37-43 37H69z" fill="#a5f0d7" stroke="#a5f0d7" stroke-width="7"/><path d="M94 191l32-28 32 10 52-46m-19 2 19-2-2 20" fill="none" stroke="#174a47" stroke-width="10"/><path d="M252 65q5 17 22 22-17 5-22 22-5-17-22-22 17-5 22-22z" fill="#ffde89"/><circle cx="274" cy="122" r="6" fill="#ffde89"/></g></g></g></svg>

@@ -1,0 +1,26 @@
+{
+  "name": "nuvemshop-sales-cro-skills",
+  "displayName": "Nuvemshop Sales & CRO Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "10 English skills for Nuvemshop: product variants, mobile checkout, Pix, installments, Brazilian shipping by CEP, coupon profitability, popup opt-ins, cart recovery, Shopping feeds and GA4. Optional Poptin guidance.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Nuvemshop",
+    "Brazil",
+    "Pix",
+    "Nuvem Pago",
+    "Nuvem Envio",
+    "CEP",
+    "CRO",
+    "ecommerce",
+    "GA4",
+    "Poptin"
+  ]
+}
